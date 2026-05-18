@@ -1,0 +1,3 @@
+-- Applied remotely on 2026-05-15. Stub added to keep local migrations in sync.
+-- Creates: order_status enum, addresses, cart_items, orders, order_items,
+--          notifications tables with RLS policies, realtime enabled on orders.

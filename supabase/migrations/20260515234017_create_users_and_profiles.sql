@@ -1,0 +1,3 @@
+-- Applied remotely on 2026-05-15. Stub added to keep local migrations in sync.
+-- Creates: auth trigger, profiles table, user_role enum, account_status enum,
+--          handle_new_user() trigger function, RLS policies for profiles.

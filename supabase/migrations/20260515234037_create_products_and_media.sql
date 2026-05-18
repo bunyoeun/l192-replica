@@ -1,0 +1,3 @@
+-- Applied remotely on 2026-05-15. Stub added to keep local migrations in sync.
+-- Creates: product_status enum, categories, stores, products, product_images,
+--          reviews, wishlists tables with RLS policies and indexes.

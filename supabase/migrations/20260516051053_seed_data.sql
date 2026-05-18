@@ -1,0 +1,2 @@
+-- Applied remotely on 2026-05-16. Stub added to keep local migrations in sync.
+-- Seeds: 8 categories, 3 stores, 12 products, 16 product_images, 4 profiles.

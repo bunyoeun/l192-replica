@@ -1,0 +1,3 @@
+-- Applied remotely on 2026-05-15. Stub added to keep local migrations in sync.
+-- Creates: payment_status enum, subscription_plan enum, subscription_status enum,
+--          coupons, payments, payouts, subscriptions tables with RLS policies.

@@ -1,0 +1,3 @@
+-- Applied remotely on 2026-05-15. Stub added to keep local migrations in sync.
+-- Fixes initial security advisor warnings: RLS policies, function permissions,
+--          reduce_stock_on_order() trigger function.

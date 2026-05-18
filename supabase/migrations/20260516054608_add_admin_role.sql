@@ -1,0 +1,2 @@
+-- Applied remotely on 2026-05-16. Stub added to keep local migrations in sync.
+-- Adds is_admin() helper function and admin-role RLS policies.
