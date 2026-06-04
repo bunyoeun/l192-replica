@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --navy: #0a1f44;
+    --navy-dark: #061530;
+    --navy-mid: #122b5e;
+    --navy-light: #1e3d7a;
+    --accent: #1a73e8;
+    --gold: #f0b429;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply font-sans text-gray-900 bg-gray-100 antialiased;
+    font-size: 14px;
+  }
+
+  a {
+    @apply text-inherit;
+  }
+
+  button {
+    @apply font-sans cursor-pointer;
+  }
+}
+
+@layer utilities {
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
